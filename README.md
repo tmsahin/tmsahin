@@ -16,7 +16,5 @@
 
 ## Key skills
 
-- **Languages:** C, Python
-- **Embedded:** STM32 (HAL, FreeRTOS, STM32CubeIDE), UART, stepper motor control
+- **Embedded:** C, STM32 (HAL, FreeRTOS, STM32CubeIDE), UART, stepper motor control
 - **Hardware:** Fusion 360, 3D printing, soldering
-- **Testing and tools:** CMake, CTest, AddressSanitizer, Git
