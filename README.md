@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="cube.svg" alt="A scrambled Rubik's cube" width="300">
+  <img src="cube-animated.svg" alt="A Rubik's cube scrambling itself and then solving" width="380">
 </p>
 
 <h1 align="center">Tahir Sahin</h1>
