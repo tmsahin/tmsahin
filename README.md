@@ -1,35 +1,13 @@
-```
-                     #
-                  #OOOOO#
-              ##OOOOOOOOOOO##
-           #WWWWW  OOOOO  BBBBB#
-       ##WWWWWWWWWWW   BBBBBBBBBBB##
-    #RRRRR  WWWWW  WWWWW  BBBBB  GGGGG#
-##RRRRRRRRRRR   WWWWWWWWWWW   GGGGGGGGGGG##
-#GG###RRRR  YYYYY  WWWWW  RRRRR  GGGG###GG#
-#GGGGG###YYYYYYYYYYYY RRRRRRRRRRRR###GGGGG#
-#GGGGGG BB###YYYY  BBBBB  RRRR###WW GGGGGG#
-#GGGGGG BBBBB###BBBBBBBBBBB###WWWWW GGGGGG#
-#RR  GG BBBBBB OO##BBBBB##BB WWWWWW GG  YY#
-#RRRRRR BBBBBB OOOOO###BBBBB WWWWWW YYYYYY#
-#RRRRRR GG  BB OOOOOO#BBBBBB WW  RR YYYYYY#
-#RRRRRR GGGGGG OOOOOO#BBBBBB RRRRRR YYYYYY#
-#OO  RR GGGGGG WW  OO#BB  OO RRRRRR YY  WW#
-#OOOOOO GGGGGG WWWWWW#OOOOOO RRRRRR WWWWWW#
-#OOOOOO YY  GG WWWWWW#OOOOOO RR  GG WWWWWW#
-##OOOOO YYYYY  WWWWWW#OOOOOO  GGGGG WWWWW##
-    #OO YYYYYY BB  WW#OO  GG GGGGGG WW#
-       ##YYYYY BBBBB # GGGGG GGGGG##
-           #YY BBBBBB#GGGGGG GG#
-              ##BBBBB#GGGGG##
-                  #BB#GG#
-                     #
-```
+<p align="center">
+  <img src="cube.svg" alt="A scrambled Rubik's cube" width="300">
+</p>
 
-# Tahir
+<h1 align="center">Tahir</h1>
 
-Final-year Computer Systems Engineering student at the University of East Anglia,
-working on embedded systems and robotics.
+<p align="center">
+  Final-year Computer Systems Engineering student at the University of East Anglia,<br>
+  working on embedded systems and robotics.
+</p>
 
 ## Featured projects
 
