@@ -2,7 +2,7 @@
   <img src="cube.svg" alt="A scrambled Rubik's cube" width="300">
 </p>
 
-<h1 align="center">Tahir</h1>
+<h1 align="center">Tahir Sahin</h1>
 
 <p align="center">
   Final-year Computer Systems Engineering student at the University of East Anglia,<br>
