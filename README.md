@@ -2,6 +2,12 @@
   <img src="cube-motion.svg" alt="A Rubik's cube scrambling itself and then solving" width="380">
 </p>
 
+<table width="100%">
+<tr>
+<td>
+
+<img src="frame-strip.svg" width="100%" alt="">
+
 <h1 align="center">Tahir Sahin</h1>
 
 <p align="center">
@@ -18,3 +24,9 @@
 
 - **Embedded:** C, STM32 (HAL, FreeRTOS, STM32CubeIDE), UART, stepper motor control
 - **Hardware:** Fusion 360, 3D printing, soldering
+
+<img src="frame-strip.svg" width="100%" alt="">
+
+</td>
+</tr>
+</table>
