@@ -9,12 +9,12 @@
   working on embedded systems and robotics.
 </p>
 
-<p align="center"><br><img src="featured-heading.svg" alt="Featured projects"></p>
+<p align="left"><br><img src="featured-heading.svg" alt="Featured projects"></p>
 
 - **[Rubik's Cube Solving Robot](https://github.com/tmsahin/Rubiks-Cube-Solving-Robot)**:
   STM32 robot with six stepper motors and my own layer-by-layer solver in C.
 
-<p align="center"><br><img src="skills-heading.svg" alt="Key skills"></p>
+<p align="left"><br><img src="skills-heading.svg" alt="Key skills"></p>
 
 - **Embedded:** C, STM32 (HAL, FreeRTOS, STM32CubeIDE), UART, stepper motor control
 - **Hardware:** Fusion 360, 3D printing, soldering
